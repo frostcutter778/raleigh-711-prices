@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T10:36:31.156Z",
+  "generatedAt": "2026-12-12T03:45:01.825Z",
   "lastError": null,
   "intervalMinutes": 5,
   "stations": {
@@ -16,7 +16,7 @@
       "url": "https://www.7-eleven.com/locations/nc/raleigh/4245-louisburg-rd-41842",
       "distanceLabel": "5.5 mi",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=35.84205%2C-78.57671",
-      "lastSeenAt": "2026-12-11T10:36:31.156Z"
+      "lastSeenAt": "2026-12-12T03:45:01.825Z"
     },
     "42196": {
       "id": "42196",
@@ -31,7 +31,7 @@
       "url": "https://www.7-eleven.com/locations/nc/raleigh/7707-fayetteville-rd-42196",
       "distanceLabel": "8.3 mi",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=35.66815%2C-78.69503",
-      "lastSeenAt": "2026-12-11T10:36:31.156Z"
+      "lastSeenAt": "2026-12-12T03:45:01.825Z"
     },
     "44652": {
       "id": "44652",
@@ -46,7 +46,7 @@
       "url": "https://www.7-eleven.com/locations/nc/raleigh/7413-louisburg-road-44652",
       "distanceLabel": "8.6 mi",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=35.87599%2C-78.54114",
-      "lastSeenAt": "2026-12-11T10:36:31.156Z"
+      "lastSeenAt": "2026-12-12T03:45:01.825Z"
     },
     "44653": {
       "id": "44653",
@@ -61,7 +61,7 @@
       "url": "https://www.7-eleven.com/locations/nc/raleigh/850-capital-blvd.-44653",
       "distanceLabel": "0.9 mi",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=35.792441%2C-78.641686",
-      "lastSeenAt": "2026-12-11T10:36:31.156Z"
+      "lastSeenAt": "2026-12-12T03:45:01.825Z"
     },
     "44656": {
       "id": "44656",
@@ -76,7 +76,7 @@
       "url": "https://www.7-eleven.com/locations/nc/raleigh/3912-western-blvd.-44656",
       "distanceLabel": "3.0 mi",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=35.78501%2C-78.69124",
-      "lastSeenAt": "2026-12-11T10:36:31.156Z"
+      "lastSeenAt": "2026-12-12T03:45:01.825Z"
     },
     "44657": {
       "id": "44657",
@@ -91,7 +91,7 @@
       "url": "https://www.7-eleven.com/locations/nc/raleigh/2600-south-saunders-st-44657",
       "distanceLabel": "2.3 mi",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=35.74817%2C-78.64952",
-      "lastSeenAt": "2026-12-11T10:36:31.156Z"
+      "lastSeenAt": "2026-12-12T03:45:01.825Z"
     },
     "44658": {
       "id": "44658",
@@ -106,7 +106,7 @@
       "url": "https://www.7-eleven.com/locations/nc/raleigh/10920-creedmoor-road-44658",
       "distanceLabel": "11.5 mi",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=35.9419%2C-78.68548",
-      "lastSeenAt": "2026-12-11T10:36:31.156Z"
+      "lastSeenAt": "2026-12-12T03:45:01.825Z"
     },
     "46876": {
       "id": "46876",
@@ -121,7 +121,7 @@
       "url": "https://www.7-eleven.com/locations/nc/raleigh/1741-trawick-road-46876",
       "distanceLabel": "3.7 mi",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=35.80131%2C-78.57841",
-      "lastSeenAt": "2026-12-11T10:36:31.156Z"
+      "lastSeenAt": "2026-12-12T03:45:01.825Z"
     }
   },
   "readings": [
@@ -54211,6 +54211,94 @@
       "premium": 4.149,
       "diesel": 4.659,
       "kerosene": 6.999
+    },
+    {
+      "storeId": "44653",
+      "observedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T15:52:14-05:00",
+      "signature": "2026-12-11T15:52:14-05:00|3259|3709|4109|4799|",
+      "regular": 3.259,
+      "midgrade": 3.709,
+      "premium": 4.109,
+      "diesel": 4.799,
+      "kerosene": null
+    },
+    {
+      "storeId": "44657",
+      "observedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T10:00:23-05:00",
+      "signature": "2026-12-11T10:00:23-05:00|3259|3659|3959|4799|",
+      "regular": 3.259,
+      "midgrade": 3.659,
+      "premium": 3.959,
+      "diesel": 4.799,
+      "kerosene": null
+    },
+    {
+      "storeId": "44656",
+      "observedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T15:15:50-05:00",
+      "signature": "2026-12-11T15:15:50-05:00|3099|3549|3949|4579|",
+      "regular": 3.099,
+      "midgrade": 3.549,
+      "premium": 3.949,
+      "diesel": 4.579,
+      "kerosene": null
+    },
+    {
+      "storeId": "46876",
+      "observedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T22:39:14-05:00",
+      "signature": "2026-12-11T22:39:14-05:00|3179|3629|4029|4569|",
+      "regular": 3.179,
+      "midgrade": 3.629,
+      "premium": 4.029,
+      "diesel": 4.569,
+      "kerosene": null
+    },
+    {
+      "storeId": "41842",
+      "observedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T18:47:10-05:00",
+      "signature": "2026-12-11T18:47:10-05:00|3239|3689|4089|4519|",
+      "regular": 3.239,
+      "midgrade": 3.689,
+      "premium": 4.089,
+      "diesel": 4.519,
+      "kerosene": null
+    },
+    {
+      "storeId": "42196",
+      "observedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T21:46:33-05:00",
+      "signature": "2026-12-11T21:46:33-05:00|3179|3579|3979|4799|",
+      "regular": 3.179,
+      "midgrade": 3.579,
+      "premium": 3.979,
+      "diesel": 4.799,
+      "kerosene": null
+    },
+    {
+      "storeId": "44652",
+      "observedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T15:15:16-05:00",
+      "signature": "2026-12-11T15:15:16-05:00|3259|3709|4109|5169|",
+      "regular": 3.259,
+      "midgrade": 3.709,
+      "premium": 4.109,
+      "diesel": 5.169,
+      "kerosene": null
+    },
+    {
+      "storeId": "44658",
+      "observedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T21:27:19-05:00",
+      "signature": "2026-12-11T21:27:19-05:00|3219|3669|4069|4639|6999",
+      "regular": 3.219,
+      "midgrade": 3.669,
+      "premium": 4.069,
+      "diesel": 4.639,
+      "kerosene": 6.999
     }
   ],
   "changes": [
@@ -57570,6 +57658,267 @@
       "grade": "kerosene",
       "oldPrice": 6.599,
       "newPrice": 6.999
+    },
+    {
+      "id": 374,
+      "storeId": "44653",
+      "detectedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T15:52:14-05:00",
+      "grade": "regular",
+      "oldPrice": 3.279,
+      "newPrice": 3.259
+    },
+    {
+      "id": 375,
+      "storeId": "44653",
+      "detectedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T15:52:14-05:00",
+      "grade": "midgrade",
+      "oldPrice": 3.729,
+      "newPrice": 3.709
+    },
+    {
+      "id": 376,
+      "storeId": "44653",
+      "detectedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T15:52:14-05:00",
+      "grade": "premium",
+      "oldPrice": 4.129,
+      "newPrice": 4.109
+    },
+    {
+      "id": 377,
+      "storeId": "44657",
+      "detectedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T10:00:23-05:00",
+      "grade": "regular",
+      "oldPrice": 3.279,
+      "newPrice": 3.259
+    },
+    {
+      "id": 378,
+      "storeId": "44657",
+      "detectedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T10:00:23-05:00",
+      "grade": "midgrade",
+      "oldPrice": 3.679,
+      "newPrice": 3.659
+    },
+    {
+      "id": 379,
+      "storeId": "44657",
+      "detectedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T10:00:23-05:00",
+      "grade": "premium",
+      "oldPrice": 3.979,
+      "newPrice": 3.959
+    },
+    {
+      "id": 380,
+      "storeId": "44656",
+      "detectedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T15:15:50-05:00",
+      "grade": "regular",
+      "oldPrice": 3.299,
+      "newPrice": 3.099
+    },
+    {
+      "id": 381,
+      "storeId": "44656",
+      "detectedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T15:15:50-05:00",
+      "grade": "midgrade",
+      "oldPrice": 3.749,
+      "newPrice": 3.549
+    },
+    {
+      "id": 382,
+      "storeId": "44656",
+      "detectedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T15:15:50-05:00",
+      "grade": "premium",
+      "oldPrice": 4.149,
+      "newPrice": 3.949
+    },
+    {
+      "id": 383,
+      "storeId": "44656",
+      "detectedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T15:15:50-05:00",
+      "grade": "diesel",
+      "oldPrice": 4.619,
+      "newPrice": 4.579
+    },
+    {
+      "id": 384,
+      "storeId": "46876",
+      "detectedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T22:39:14-05:00",
+      "grade": "regular",
+      "oldPrice": 3.299,
+      "newPrice": 3.179
+    },
+    {
+      "id": 385,
+      "storeId": "46876",
+      "detectedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T22:39:14-05:00",
+      "grade": "midgrade",
+      "oldPrice": 3.749,
+      "newPrice": 3.629
+    },
+    {
+      "id": 386,
+      "storeId": "46876",
+      "detectedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T22:39:14-05:00",
+      "grade": "premium",
+      "oldPrice": 4.149,
+      "newPrice": 4.029
+    },
+    {
+      "id": 387,
+      "storeId": "46876",
+      "detectedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T22:39:14-05:00",
+      "grade": "diesel",
+      "oldPrice": 4.589,
+      "newPrice": 4.569
+    },
+    {
+      "id": 388,
+      "storeId": "41842",
+      "detectedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T18:47:10-05:00",
+      "grade": "regular",
+      "oldPrice": 3.299,
+      "newPrice": 3.239
+    },
+    {
+      "id": 389,
+      "storeId": "41842",
+      "detectedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T18:47:10-05:00",
+      "grade": "midgrade",
+      "oldPrice": 3.749,
+      "newPrice": 3.689
+    },
+    {
+      "id": 390,
+      "storeId": "41842",
+      "detectedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T18:47:10-05:00",
+      "grade": "premium",
+      "oldPrice": 4.149,
+      "newPrice": 4.089
+    },
+    {
+      "id": 391,
+      "storeId": "41842",
+      "detectedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T18:47:10-05:00",
+      "grade": "diesel",
+      "oldPrice": 4.559,
+      "newPrice": 4.519
+    },
+    {
+      "id": 392,
+      "storeId": "42196",
+      "detectedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T21:46:33-05:00",
+      "grade": "regular",
+      "oldPrice": 3.299,
+      "newPrice": 3.179
+    },
+    {
+      "id": 393,
+      "storeId": "42196",
+      "detectedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T21:46:33-05:00",
+      "grade": "midgrade",
+      "oldPrice": 3.699,
+      "newPrice": 3.579
+    },
+    {
+      "id": 394,
+      "storeId": "42196",
+      "detectedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T21:46:33-05:00",
+      "grade": "premium",
+      "oldPrice": 4.099,
+      "newPrice": 3.979
+    },
+    {
+      "id": 395,
+      "storeId": "44652",
+      "detectedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T15:15:16-05:00",
+      "grade": "regular",
+      "oldPrice": 3.299,
+      "newPrice": 3.259
+    },
+    {
+      "id": 396,
+      "storeId": "44652",
+      "detectedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T15:15:16-05:00",
+      "grade": "midgrade",
+      "oldPrice": 3.749,
+      "newPrice": 3.709
+    },
+    {
+      "id": 397,
+      "storeId": "44652",
+      "detectedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T15:15:16-05:00",
+      "grade": "premium",
+      "oldPrice": 4.149,
+      "newPrice": 4.109
+    },
+    {
+      "id": 398,
+      "storeId": "44652",
+      "detectedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T15:15:16-05:00",
+      "grade": "diesel",
+      "oldPrice": 5.199,
+      "newPrice": 5.169
+    },
+    {
+      "id": 399,
+      "storeId": "44658",
+      "detectedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T21:27:19-05:00",
+      "grade": "regular",
+      "oldPrice": 3.299,
+      "newPrice": 3.219
+    },
+    {
+      "id": 400,
+      "storeId": "44658",
+      "detectedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T21:27:19-05:00",
+      "grade": "midgrade",
+      "oldPrice": 3.749,
+      "newPrice": 3.669
+    },
+    {
+      "id": 401,
+      "storeId": "44658",
+      "detectedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T21:27:19-05:00",
+      "grade": "premium",
+      "oldPrice": 4.149,
+      "newPrice": 4.069
+    },
+    {
+      "id": 402,
+      "storeId": "44658",
+      "detectedAt": "2026-12-12T03:45:01.825Z",
+      "priceUpdatedAt": "2026-12-11T21:27:19-05:00",
+      "grade": "diesel",
+      "oldPrice": 4.659,
+      "newPrice": 4.639
     }
   ]
 }
