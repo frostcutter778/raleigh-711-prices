@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T09:06:06.333Z",
-  "lastError": null,
+  "generatedAt": "2026-12-22T09:38:53.262Z",
+  "lastError": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
   "intervalMinutes": 5,
   "stations": {
     "41842": {
