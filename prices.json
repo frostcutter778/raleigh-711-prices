@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T11:59:25.550Z",
-  "lastError": null,
+  "generatedAt": "2026-12-29T12:04:04.914Z",
+  "lastError": "7-Eleven token request failed (403)",
   "intervalMinutes": 5,
   "stations": {
     "41842": {
